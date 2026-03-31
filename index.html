@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kecamatan Kepahiang — Kabupaten Kepahiang</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0F2A5C;
+  --navy-dark: #091B3D;
+  --navy-mid: #1A3F7A;
+  --gold: #C9A227;
+  --gold-light: #E8C04A;
+  --gold-pale: #FDF6E3;
+  --cream: #F8F5EF;
+  --white: #FFFFFF;
+  --gray-50: #F9F9F8;
+  --gray-100: #F0EDE8;
+  --gray-200: #D8D4CB;
+  --gray-400: #9A9287;
+  --gray-600: #5C5549;
+  --gray-800: #2C2820;
+  --red: #C0392B;
+  --green: #1A6B3C;
+  --shadow-sm: 0 1px 4px rgba(15,42,92,0.08);
+  --shadow-md: 0 4px 16px rgba(15,42,92,0.12);
+  --shadow-lg: 0 8px 32px rgba(15,42,92,0.16);
+  --radius: 10px;
+  --radius-lg: 16px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body { font-family:'Plus Jakarta Sans', sans-serif; color:var(--gray-800); background:var(--cream); line-height:1.6; }
+
+/* ── TOPBAR ── */
+.topbar {
+  background: var(--navy-dark);
+  color: rgba(255,255,255,0.7);
+  font-size: 12px;
+  padding: 6px 0;
+}
+.topbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.topbar a { color: var(--gold-light); text-decoration: none; margin-left: 16px; }
+.topbar a:hover { color: var(--white); }
+
+/* ── HEADER ── */
+header {
+  background: var(--navy);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-lg);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.logo-emblem {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: white;
+  border: 2px solid rgba(201,162,39,0.4);
+  overflow: hidden;
+}
+.logo-emblem img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+.logo-text h1 {
+  font-family: 'Lora', serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+}
+.logo-text p {
+  font-size: 12px;
+  color: var(--gold-light);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+nav { display: flex; align-items: center; gap: 4px; }
+nav a {
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+nav a:hover, nav a.active { background: rgba(201,162,39,0.2); color: var(--gold-light); }
+.btn-login {
+  background: var(--gold);
+  color: var(--navy-dark) !important;
+  font-weight: 700 !important;
+  padding: 8px 18px !important;
+}
+.btn-login:hover { background: var(--gold-light) !important; }
+.mobile-menu-btn { display:none; background:none; border:none; color:white; font-size:22px; cursor:pointer; }
+
+/* ── CONTAINER ── */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* ── PAGES ── */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ── HERO ── */
+.hero {
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 60%, #1E4F7A 100%);
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content:'';
+  position:absolute;
+  top:-80px; right:-100px;
+  width:500px; height:500px;
+  border-radius:50%;
+  border: 80px solid rgba(201,162,39,0.08);
+}
+.hero::after {
+  content:'';
+  position:absolute;
+  bottom:-120px; left:-60px;
+  width:400px; height:400px;
+  border-radius:50%;
+  border: 60px solid rgba(201,162,39,0.06);
+}
+.hero-content { position:relative; z-index:2; max-width: 680px; }
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,162,39,0.15);
+  border: 1px solid rgba(201,162,39,0.3);
+  color: var(--gold-light);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.hero h2 {
+  font-family: 'Lora', serif;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+.hero h2 span { color: var(--gold-light); }
+.hero p {
+  font-size: 16px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.7;
+  margin-bottom: 36px;
+  max-width: 540px;
+}
+.hero-actions { display:flex; gap:14px; flex-wrap:wrap; }
+.btn-primary {
+  background: var(--gold);
+  color: var(--navy-dark);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 13px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+.btn-secondary {
+  background: transparent;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 14px;
+  padding: 13px 28px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-secondary:hover { border-color: var(--gold-light); color: var(--gold-light); }
+
+/* STATS ROW */
+.stats-row {
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.stat-item {
+  padding: 28px 24px;
+  border-right: 1px solid var(--gray-100);
+  text-align: center;
+}
+.stat-item:last-child { border-right: none; }
+.stat-num {
+  font-family: 'Lora', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1;
+}
+.stat-num span { color: var(--gold); font-size: 24px; }
+.stat-label { font-size: 12px; color: var(--gray-400); font-weight: 500; margin-top: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* ── SECTION ── */
+.section { padding: 72px 0; }
+.section-alt { background: var(--white); }
+.section-header { text-align:center; margin-bottom: 52px; }
+.section-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: block;
+}
+.section-title {
+  font-family: 'Lora', serif;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 14px;
+}
+.section-subtitle { font-size: 15px; color: var(--gray-600); max-width: 520px; margin: 0 auto; line-height: 1.7; }
+
+/* ── BERITA GRID ── */
+.news-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 28px; }
+.news-featured {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.news-featured:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.news-featured-img {
+  height: 260px;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  position: relative;
+}
+.news-featured-img .category-tag {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: var(--gold);
+  color: var(--navy-dark);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.news-featured-body { padding: 28px; }
+.news-featured-body h3 {
+  font-family: 'Lora', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+.news-featured-body p { font-size: 14px; color: var(--gray-600); line-height: 1.7; }
+.news-meta { display:flex; gap:16px; align-items:center; margin-top:16px; }
+.news-meta span { font-size:12px; color:var(--gray-400); display:flex; align-items:center; gap:4px; }
+
+.news-sidebar { display: flex; flex-direction: column; gap: 16px; }
+.news-card-sm {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+.news-card-sm:hover { border-left-color: var(--gold); box-shadow: var(--shadow-md); }
+.news-card-sm .tag { font-size:10px; font-weight:700; color:var(--navy); background:var(--gray-100); padding:2px 8px; border-radius:10px; text-transform:uppercase; margin-bottom:8px; display:inline-block; }
+.news-card-sm h4 { font-size:13.5px; font-weight:600; color:var(--navy); line-height:1.4; margin-bottom:8px; }
+.news-card-sm .date { font-size:11px; color:var(--gray-400); }
+
+/* ── LAYANAN GRID ── */
+.layanan-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.layanan-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s;
+  border: 1.5px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+.layanan-card::after {
+  content:'';
+  position:absolute;
+  bottom:0; left:0; right:0;
+  height:3px;
+  background:var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.25s;
+  transform-origin: left;
+}
+.layanan-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--gray-100); }
+.layanan-card:hover::after { transform: scaleX(1); }
+.layanan-icon { font-size:36px; margin-bottom:20px; }
+.layanan-card h3 { font-size:16px; font-weight:700; color:var(--navy); margin-bottom:10px; }
+.layanan-card p { font-size:13.5px; color:var(--gray-600); line-height:1.6; }
+
+/* ── PENGUMUMAN ── */
+.pengumuman-list { display: flex; flex-direction: column; gap: 0; }
+.pengumuman-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--gray-100);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.pengumuman-item:last-child { border-bottom: none; }
+.pengumuman-item:hover { background: var(--gray-50); margin: 0 -16px; padding: 20px 16px; border-radius: 8px; }
+.pengumuman-date {
+  text-align: center;
+  min-width: 54px;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 8px;
+  padding: 10px 8px;
+  flex-shrink: 0;
+}
+.pengumuman-date .day { font-family:'Lora',serif; font-size:22px; font-weight:700; line-height:1; }
+.pengumuman-date .month { font-size:10px; text-transform:uppercase; color:var(--gold-light); letter-spacing:0.5px; }
+.pengumuman-body h4 { font-size:14px; font-weight:600; color:var(--navy); margin-bottom:6px; line-height:1.4; }
+.pengumuman-body p { font-size:12.5px; color:var(--gray-600); }
+.pengumuman-badge {
+  display:inline-block;
+  font-size:10px;
+  font-weight:700;
+  padding:2px 8px;
+  border-radius:10px;
+  margin-bottom:6px;
+}
+.badge-penting { background:#FEF2F2; color:#C0392B; }
+.badge-info { background:#EFF6FF; color:#1A52A1; }
+.badge-umum { background:var(--gray-100); color:var(--gray-600); }
+
+/* ── STRUKTUR ── */
+.org-chart { display:flex; flex-direction:column; align-items:center; gap:0; }
+.org-level { display:flex; justify-content:center; gap:20px; position:relative; }
+.org-connector-v {
+  width:2px;
+  height:40px;
+  background:var(--navy-mid);
+  opacity:0.3;
+  margin: 0 auto;
+}
+.org-card {
+  background:var(--white);
+  border-radius:var(--radius);
+  padding:18px 20px;
+  text-align:center;
+  box-shadow:var(--shadow-md);
+  border-top:4px solid var(--navy);
+  min-width:160px;
+  max-width:200px;
+  transition: all 0.2s;
+  cursor:pointer;
+}
+.org-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-lg); }
+.org-card.gold { border-top-color:var(--gold); }
+.org-card.green { border-top-color:var(--green); }
+.org-card .avatar {
+  width:52px; height:52px;
+  background:var(--navy);
+  border-radius:50%;
+  margin:0 auto 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  color:white;
+}
+.org-card.gold .avatar { background:var(--gold); }
+.org-card.green .avatar { background:var(--green); }
+.org-card h4 { font-size:13px; font-weight:700; color:var(--navy); margin-bottom:4px; line-height:1.3; }
+.org-card .jabatan { font-size:11px; color:var(--gray-400); font-weight:500; }
+.org-card .nip { font-size:10px; color:var(--gray-400); margin-top:4px; }
+
+/* ── WILAYAH CARD ── */
+.wilayah-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:32px; }
+.wilayah-box {
+  background:var(--white);
+  border-radius:var(--radius-lg);
+  padding:32px;
+  box-shadow:var(--shadow-sm);
+  border-top:4px solid var(--navy);
+}
+.wilayah-box.kelurahan { border-top-color:var(--gold); }
+.wilayah-box h3 {
+  font-family:'Lora',serif;
+  font-size:18px;
+  color:var(--navy);
+  margin-bottom:20px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.wilayah-list { list-style:none; display:flex; flex-direction:column; gap:8px; }
+.wilayah-list li {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:13.5px;
+  color:var(--gray-800);
+  padding:10px 14px;
+  background:var(--gray-50);
+  border-radius:8px;
+  border-left:3px solid var(--gray-200);
+  transition:all 0.15s;
+}
+.wilayah-list li:hover { border-left-color:var(--gold); background:var(--gold-pale); }
+.wilayah-list li .num {
+  font-size:11px;
+  font-weight:700;
+  color:var(--gray-400);
+  min-width:20px;
+}
+
+/* ── PROFIL PAGE ── */
+.profil-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+.profil-text .lead { font-size:16px; color:var(--navy); font-weight:600; margin-bottom:16px; }
+.profil-text p { font-size:14.5px; color:var(--gray-600); line-height:1.75; margin-bottom:16px; }
+.visi-misi-box {
+  background:var(--navy);
+  color:white;
+  border-radius:var(--radius-lg);
+  padding:36px;
+}
+.visi-misi-box h3 {
+  font-family:'Lora',serif;
+  font-size:15px;
+  color:var(--gold-light);
+  margin-bottom:10px;
+  margin-top:20px;
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+}
+.visi-misi-box h3:first-child { margin-top:0; }
+.visi-misi-box p { font-size:14px; color:rgba(255,255,255,0.85); line-height:1.7; font-style:italic; }
+.visi-misi-box ul { padding-left:18px; }
+.visi-misi-box ul li { font-size:13.5px; color:rgba(255,255,255,0.8); line-height:1.65; margin-bottom:6px; }
+
+/* ── FORM ── */
+.form-group { margin-bottom: 18px; }
+.form-group label { display:block; font-size:13px; font-weight:600; color:var(--gray-600); margin-bottom:6px; }
+.form-group input, .form-group textarea, .form-group select {
+  width:100%;
+  border:1.5px solid var(--gray-200);
+  border-radius:8px;
+  padding:10px 14px;
+  font-size:14px;
+  font-family:inherit;
+  color:var(--gray-800);
+  background:var(--white);
+  transition:border-color 0.2s;
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+  outline:none; border-color:var(--navy);
+}
+.form-group textarea { resize:vertical; min-height:100px; }
+.btn-submit {
+  background:var(--navy);
+  color:var(--white);
+  font-size:14px;
+  font-weight:700;
+  padding:12px 28px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  transition:background 0.2s;
+}
+.btn-submit:hover { background:var(--navy-mid); }
+.btn-full {
+  width:100%;
+  background:var(--navy);
+  color:var(--white);
+  font-size:14px;
+  font-weight:600;
+  padding:12px 20px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  transition:background 0.2s;
+}
+.btn-full:hover { background:var(--navy-mid); }
+
+/* Filter berita */
+.filter-btn {
+  background:var(--white);
+  color:var(--gray-600);
+  font-size:13px;
+  font-weight:600;
+  padding:8px 18px;
+  border-radius:8px;
+  border:1.5px solid var(--gray-200);
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active { background:var(--navy); color:var(--white); border-color:var(--navy); }
+
+/* ── DASHBOARD ── */
+.dashboard-wrap { display:grid; grid-template-columns:240px 1fr; min-height:calc(100vh - 100px); }
+.sidebar { background:var(--navy-dark); padding:28px 0; display:flex; flex-direction:column; }
+.sidebar-user { padding:24px 24px 20px; border-bottom:1px solid rgba(255,255,255,0.08); text-align:center; }
+.sidebar-user .ava { font-size:40px; margin-bottom:12px; }
+.sidebar-user h4 { font-size:14px; font-weight:700; color:var(--white); margin-bottom:4px; }
+.sidebar-user p { font-size:12px; color:var(--gold-light); }
+.sidebar-menu { padding:16px 16px; flex:1; display:flex; flex-direction:column; gap:4px; }
+.sidebar-menu a {
+  display:flex; align-items:center; gap:10px;
+  padding:10px 14px; border-radius:8px;
+  color:rgba(255,255,255,0.65); font-size:13.5px; font-weight:500;
+  cursor:pointer; transition:all 0.15s; text-decoration:none;
+}
+.sidebar-menu a:hover, .sidebar-menu a.active { background:rgba(255,255,255,0.1); color:var(--white); }
+.sidebar-menu a .ico { font-size:16px; }
+.sidebar-logout { padding:16px 16px 0; border-top:1px solid rgba(255,255,255,0.08); margin-top:auto; }
+.sidebar-logout button {
+  width:100%; background:rgba(192,57,43,0.15); color:#F87171;
+  border:1px solid rgba(192,57,43,0.3); padding:10px; border-radius:8px;
+  font-size:13px; font-weight:600; cursor:pointer; transition:all 0.2s;
+}
+.sidebar-logout button:hover { background:rgba(192,57,43,0.25); }
+.dashboard-content { padding:32px; background:var(--cream); }
+.dash-header { margin-bottom:28px; }
+.dash-header h2 { font-family:'Lora',serif; font-size:24px; color:var(--navy); margin-bottom:4px; }
+.dash-header p { font-size:13.5px; color:var(--gray-400); }
+.dash-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:28px; }
+.dash-stat {
+  background:var(--white); border-radius:var(--radius); padding:20px 24px;
+  box-shadow:var(--shadow-sm); display:flex; align-items:center; gap:16px;
+}
+.dash-stat .icon { font-size:28px; }
+.dash-stat-num { font-family:'Lora',serif; font-size:28px; font-weight:700; color:var(--navy); }
+.dash-stat-label { font-size:12px; color:var(--gray-400); font-weight:500; text-transform:uppercase; }
+.card-box { background:var(--white); border-radius:var(--radius-lg); box-shadow:var(--shadow-sm); padding:28px; margin-bottom:24px; }
+.card-box-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+.card-box-header h3 { font-size:16px; font-weight:700; color:var(--navy); }
+.btn-add {
+  background:var(--navy); color:var(--white); font-size:13px; font-weight:600;
+  padding:8px 16px; border-radius:7px; border:none; cursor:pointer; transition:background 0.2s;
+}
+.btn-add:hover { background:var(--navy-mid); }
+.form-berita { display:none; padding-top:20px; border-top:1px solid var(--gray-100); }
+.form-berita.open { display:block; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.btn-cancel {
+  background:var(--gray-100);
+  color:var(--gray-600);
+  font-size:14px;
+  font-weight:600;
+  padding:12px 22px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  margin-top:8px;
+  margin-right:10px;
+  transition:background 0.2s;
+}
+.btn-cancel:hover { background:var(--gray-200); }
+
+/* Tabel berita */
+.table-berita { width:100%; border-collapse:collapse; }
+.table-berita th {
+  text-align:left;
+  font-size:12px;
+  font-weight:700;
+  color:var(--gray-400);
+  text-transform:uppercase;
+  letter-spacing:0.5px;
+  padding:10px 14px;
+  border-bottom:2px solid var(--gray-100);
+}
+.table-berita td {
+  padding:14px;
+  font-size:13.5px;
+  color:var(--gray-800);
+  border-bottom:1px solid var(--gray-100);
+}
+.table-berita tr:hover td { background:var(--gray-50); }
+.status-badge {
+  font-size:11px;
+  font-weight:700;
+  padding:3px 10px;
+  border-radius:12px;
+}
+.status-publish { background:#D1FAE5; color:#065F46; }
+.status-draft { background:#FEF3C7; color:#92400E; }
+.btn-action {
+  background:none;
+  border:1px solid var(--gray-200);
+  padding:4px 10px;
+  border-radius:5px;
+  font-size:12px;
+  cursor:pointer;
+  margin-right:4px;
+  transition:all 0.15s;
+}
+.btn-action:hover { border-color:var(--navy); color:var(--navy); }
+.btn-action.del:hover { border-color:var(--red); color:var(--red); }
+
+/* ── KONTAK ── */
+.kontak-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
+.kontak-info h3 { font-family:'Lora',serif; font-size:22px; color:var(--navy); margin-bottom:24px; }
+.kontak-item { display:flex; gap:16px; margin-bottom:20px; }
+.kontak-item .ico { font-size:22px; flex-shrink:0; margin-top:2px; }
+.kontak-item h4 { font-size:13px; font-weight:700; color:var(--navy); margin-bottom:4px; }
+.kontak-item p { font-size:13.5px; color:var(--gray-600); line-height:1.5; }
+.kontak-form-box {
+  background:var(--navy);
+  border-radius:var(--radius-lg);
+  padding:40px;
+}
+.kontak-form-box h3 { font-family:'Lora',serif; font-size:20px; color:var(--white); margin-bottom:24px; }
+.kontak-form-box label { color:rgba(255,255,255,0.7); }
+.kontak-form-box input, .kontak-form-box textarea, .kontak-form-box select {
+  background:rgba(255,255,255,0.08);
+  border-color:rgba(255,255,255,0.15);
+  color:var(--white);
+}
+.kontak-form-box input::placeholder, .kontak-form-box textarea::placeholder { color:rgba(255,255,255,0.35); }
+.kontak-form-box input:focus, .kontak-form-box textarea:focus { border-color:var(--gold-light); }
+
+/* ── FOOTER ── */
+footer {
+  background:var(--navy-dark);
+  color:rgba(255,255,255,0.7);
+  padding:56px 0 0;
+}
+.footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; padding-bottom:40px; }
+.footer-brand h3 { font-family:'Lora',serif; font-size:17px; color:var(--white); margin-bottom:12px; }
+.footer-brand p { font-size:13px; line-height:1.7; color:rgba(255,255,255,0.55); }
+.footer-col h4 { font-size:13px; font-weight:700; color:var(--gold-light); margin-bottom:16px; letter-spacing:0.5px; text-transform:uppercase; }
+.footer-col a { display:block; font-size:13px; color:rgba(255,255,255,0.55); text-decoration:none; margin-bottom:8px; cursor:pointer; }
+.footer-col a:hover { color:var(--gold-light); }
+.footer-bottom {
+  border-top:1px solid rgba(255,255,255,0.08);
+  padding:20px 0;
+  text-align:center;
+  font-size:12px;
+  color:rgba(255,255,255,0.4);
+}
+
+/* ── ALERT ── */
+.alert {
+  padding:14px 18px;
+  border-radius:8px;
+  font-size:13.5px;
+  margin-bottom:18px;
+  display:none;
+}
+.alert.show { display:block; }
+.alert-success { background:#D1FAE5; color:#065F46; border:1px solid #A7F3D0; }
+.alert-error { background:#FEE2E2; color:#991B1B; border:1px solid #FECACA; }
+
+/* ── LOGIN OVERLAY ── */
+.login-overlay {
+  display:none; position:fixed; inset:0; z-index:999;
+  background:rgba(9,27,61,0.7); backdrop-filter:blur(4px);
+  align-items:center; justify-content:center;
+}
+.login-overlay.open { display:flex; }
+.login-box {
+  background:var(--white); border-radius:var(--radius-lg); padding:40px;
+  width:100%; max-width:400px; box-shadow:var(--shadow-lg);
+}
+.login-box h2 { font-family:'Lora',serif; font-size:22px; color:var(--navy); margin-bottom:6px; }
+.login-box p { font-size:13px; color:var(--gray-400); margin-bottom:24px; }
+.login-close {
+  position:absolute; top:16px; right:20px;
+  background:none; border:none; font-size:22px; cursor:pointer; color:var(--gray-400);
+}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  .news-grid { grid-template-columns:1fr; }
+  .layanan-grid { grid-template-columns:1fr 1fr; }
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .profil-grid { grid-template-columns:1fr; }
+  .kontak-grid { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+  .dashboard-wrap { grid-template-columns:1fr; }
+  .sidebar { display:none; }
+  .wilayah-grid { grid-template-columns:1fr; }
+}
+@media(max-width:600px){
+  .layanan-grid { grid-template-columns:1fr; }
+  .stats-grid { grid-template-columns:1fr 1fr; }
+  .hero h2 { font-size:26px; }
+  nav { display:none; }
+  nav.open { display:flex; flex-direction:column; position:fixed; inset:0; background:var(--navy-dark); z-index:200; padding:80px 24px 24px; gap:4px; }
+  .mobile-menu-btn { display:block; }
+  .dash-stats { grid-template-columns:1fr; }
+  .form-row { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <span>📅 Selasa, 31 Maret 2026 | Portal Resmi Kecamatan Kepahiang</span>
+    <div>
+      <span>📞 (0736) 21XXX</span>
+      <a href="#" onclick="showPage('kontak')">Kontak</a>
+      <a href="#">PPID</a>
+      <a href="#">Layanan Online</a>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container header-inner">
+    <div class="logo-block">
+      <div class="logo-emblem">
+        <img src="https://logobase.net/wp-content/uploads/2025/11/Kabupaten-Kepahiang-Logo.webp" alt="Logo Kabupaten Kepahiang" onerror="this.style.display='none';this.parentElement.innerHTML='🏛️';" />
+      </div>
+      <div class="logo-text">
+        <h1>KECAMATAN KEPAHIANG</h1>
+        <p>KABUPATEN KEPAHIANG — PROVINSI BENGKULU</p>
+      </div>
+    </div>
+    <nav id="main-nav">
+      <a onclick="showPage('beranda')" class="active" id="nav-beranda">Beranda</a>
+      <a onclick="showPage('profil')" id="nav-profil">Profil</a>
+      <a onclick="showPage('struktur')" id="nav-struktur">Struktur</a>
+      <a onclick="showPage('wilayah')" id="nav-wilayah">Wilayah</a>
+      <a onclick="showPage('berita')" id="nav-berita">Berita</a>
+      <a onclick="showPage('kontak')" id="nav-kontak">Kontak</a>
+      <a onclick="openLogin()" class="btn-login">🔑 Login Pegawai</a>
+    </nav>
+    <button class="mobile-menu-btn" onclick="toggleMobileNav()">☰</button>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: BERANDA -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page active" id="page-beranda">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">🏛️ &nbsp;Pelayanan &nbsp;·&nbsp; Pembangunan &nbsp;·&nbsp; Ketertiban</div>
+        <h2>Kecamatan Kepahiang<br><span>Kabupaten Kepahiang</span></h2>
+        <p>Kecamatan Kepahiang sebagai ujung tombak pemerintahan daerah berkomitmen memberikan pelayanan prima kepada masyarakat, mendorong pembangunan yang merata, dan mewujudkan kehidupan masyarakat yang aman, tertib, dan sejahtera.</p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="showPage('profil')">📋 Profil Kecamatan</button>
+          <button class="btn-secondary" onclick="showPage('wilayah')">🗺️ Lihat Wilayah</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POSTER / BANNER BERANDA -->
+  <div class="section section-alt" id="poster-section" style="padding:28px 0;display:none;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom:20px;">
+        <span class="section-eyebrow">Media & Informasi</span>
+        <h2 class="section-title">Poster &amp; Banner</h2>
+      </div>
+      <div id="poster-display-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;"></div>
+    </div>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-row">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Kelurahan</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">16</div>
+          <div class="stat-label">Desa</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">23</div>
+          <div class="stat-label">Total Desa/Kelurahan</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100<span>%</span></div>
+          <div class="stat-label">Komitmen Pelayanan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BERITA TERBARU -->
+  <div class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Informasi Publik</span>
+        <h2 class="section-title">Berita & Pengumuman Terbaru</h2>
+        <p class="section-subtitle">Informasi terkini seputar kegiatan dan program Kecamatan Kepahiang.</p>
+      </div>
+      <div class="news-grid" id="home-news-grid">
+        <!-- diisi dinamis oleh JS -->
+      </div>
+      <div style="text-align:center;margin-top:36px;">
+        <button class="btn-primary" onclick="showPage('berita')" style="background:var(--navy);color:var(--white);">Lihat Semua Berita →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- LAYANAN -->
+  <div class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Fungsi & Tugas</span>
+        <h2 class="section-title">Layanan Kecamatan</h2>
+        <p class="section-subtitle">Kami memberikan pelayanan terbaik kepada masyarakat Kecamatan Kepahiang.</p>
+      </div>
+      <div class="layanan-grid">
+        <div class="layanan-card">
+          <div class="layanan-icon">📄</div>
+          <h3>Pelayanan Administrasi</h3>
+          <p>Pelayanan surat-menyurat, legalisasi dokumen, pengantar KTP, KK, SKCK, dan berbagai keperluan administrasi kependudukan.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">🏗️</div>
+          <h3>Koordinasi Pembangunan</h3>
+          <p>Koordinasi pelaksanaan pembangunan infrastruktur desa/kelurahan dan pemberdayaan masyarakat secara terpadu.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">🛡️</div>
+          <h3>Ketentraman & Ketertiban</h3>
+          <p>Pemeliharaan ketentraman dan ketertiban umum serta penegakan Peraturan Daerah di wilayah Kecamatan.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">🤝</div>
+          <h3>Kesejahteraan Sosial</h3>
+          <p>Koordinasi penanganan masalah sosial, bantuan sosial, dan pemberdayaan masyarakat kurang mampu.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">🏛️</div>
+          <h3>Pembinaan Pemerintahan Desa</h3>
+          <p>Pembinaan dan pengawasan penyelenggaraan pemerintahan desa/kelurahan, pengelolaan APBDes, dan BUMDes.</p>
+        </div>
+        <div class="layanan-card">
+          <div class="layanan-icon">📊</div>
+          <h3>Perencanaan & Pelaporan</h3>
+          <p>Penyusunan perencanaan dan pelaporan program kerja kecamatan yang transparan dan akuntabel.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PENGUMUMAN & KONTAK -->
+  <div class="section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;">
+        <div>
+          <span class="section-eyebrow">Terbaru</span>
+          <h2 class="section-title" style="text-align:left;margin-bottom:28px;">Pengumuman</h2>
+          <div class="pengumuman-list" id="pengumuman-list">
+            <div class="pengumuman-item">
+              <div class="pengumuman-date"><div class="day">28</div><div class="month">Mar</div></div>
+              <div class="pengumuman-body">
+                <span class="pengumuman-badge badge-penting">⚠️ Penting</span>
+                <h4>Musyawarah Perencanaan Pembangunan Kecamatan Tahun 2026</h4>
+                <p>Musrenbangcam dijadwalkan 10 April 2026. Seluruh kepala desa/lurah dimohon hadir.</p>
+              </div>
+            </div>
+            <div class="pengumuman-item">
+              <div class="pengumuman-date"><div class="day">20</div><div class="month">Mar</div></div>
+              <div class="pengumuman-body">
+                <span class="pengumuman-badge badge-info">ℹ️ Info</span>
+                <h4>Sosialisasi Program Bantuan Langsung Tunai (BLT) Dana Desa 2026</h4>
+                <p>Sosialisasi akan dilaksanakan di Aula Kecamatan pada 5 April 2026 pukul 09.00 WIB.</p>
+              </div>
+            </div>
+            <div class="pengumuman-item">
+              <div class="pengumuman-date"><div class="day">15</div><div class="month">Mar</div></div>
+              <div class="pengumuman-body">
+                <span class="pengumuman-badge badge-umum">📋 Umum</span>
+                <h4>Pekan Pelayanan Administrasi Terpadu Kecamatan (PATEN)</h4>
+                <p>Layanan PATEN dibuka setiap hari Kamis 08.00 – 14.00 WIB tanpa biaya.</p>
+              </div>
+            </div>
+            <div class="pengumuman-item">
+              <div class="pengumuman-date"><div class="day">05</div><div class="month">Mar</div></div>
+              <div class="pengumuman-body">
+                <span class="pengumuman-badge badge-info">ℹ️ Info</span>
+                <h4>Penguatan Kapasitas Perangkat Desa Se-Kecamatan Kepahiang</h4>
+                <p>Bimtek bagi perangkat desa tentang pengelolaan keuangan desa dijadwalkan 20 April 2026.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KONTAK CEPAT -->
+        <div>
+          <span class="section-eyebrow">Hubungi Kami</span>
+          <h2 class="section-title" style="text-align:left;margin-bottom:28px;">Informasi Kontak</h2>
+          <div style="background:var(--white);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-sm);">
+            <div class="kontak-item">
+              <div class="ico">📍</div>
+              <div>
+                <h4>Alamat Kantor</h4>
+                <p>Jl. Merapi No. 1, Kepahiang, Kabupaten Kepahiang, Provinsi Bengkulu 39362</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="ico">📞</div>
+              <div>
+                <h4>Telepon</h4>
+                <p>(0736) 21XXX</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="ico">📧</div>
+              <div>
+                <h4>Email Resmi</h4>
+                <p>kecamatan.kepahiang@kepahiangkab.go.id</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="ico">🕐</div>
+              <div>
+                <h4>Jam Pelayanan</h4>
+                <p>Senin – Jumat: 08.00 – 16.00 WIB</p>
+              </div>
+            </div>
+            <button class="btn-full" onclick="showPage('kontak')" style="margin-top:8px;">Kirim Pesan / Pengaduan →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: PROFIL -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-profil">
+  <div style="background:var(--navy);padding:60px 0 80px;">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--gold-light);">Tentang Kami</span>
+      <h2 class="section-title" style="color:var(--white);text-align:left;">Profil Kecamatan Kepahiang</h2>
+      <p style="color:rgba(255,255,255,0.7);font-size:15px;max-width:560px;line-height:1.7;margin-top:12px;">Kecamatan Kepahiang sebagai perangkat daerah berkomitmen mewujudkan pelayanan prima dan pembangunan yang berkeadilan bagi seluruh warga.</p>
+    </div>
+  </div>
+  <div class="section" style="margin-top:-40px;">
+    <div class="container">
+      <div class="profil-grid">
+        <div class="profil-text">
+          <p class="lead">Selayang Pandang</p>
+          <p>Kecamatan Kepahiang merupakan salah satu kecamatan yang menjadi pusat Kabupaten Kepahiang, Provinsi Bengkulu. Dipimpin oleh seorang Camat yang berkedudukan di bawah dan bertanggung jawab kepada Bupati Kepahiang melalui Sekretaris Daerah.</p>
+          <p>Kecamatan Kepahiang melaksanakan urusan pemerintahan umum, koordinasi kegiatan pemberdayaan masyarakat, koordinasi penyelenggaraan ketentraman dan ketertiban umum, serta pembinaan penyelenggaraan pemerintahan desa dan kelurahan.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;">
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:20px;border-left:4px solid var(--navy);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:6px;">Dasar Hukum</div>
+              <p style="font-size:13px;color:var(--gray-600);">PP No. 17 Tahun 2018 tentang Kecamatan & Permendagri No. 12 Tahun 2017</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:20px;border-left:4px solid var(--gold);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:6px;">Wilayah Kerja</div>
+              <p style="font-size:13px;color:var(--gray-600);">7 Kelurahan & 16 Desa — Total 23 Wilayah</p>
+            </div>
+          </div>
+        </div>
+        <div class="visi-misi-box">
+          <h3>Visi</h3>
+          <p>"Terwujudnya Kecamatan Kepahiang yang Maju, Sejahtera, dan Berdaya Saing melalui Pelayanan Prima dan Tata Kelola Pemerintahan yang Baik."</p>
+          <h3>Misi</h3>
+          <ul>
+            <li>Meningkatkan kualitas pelayanan administrasi kepada masyarakat</li>
+            <li>Mendorong percepatan pembangunan desa/kelurahan yang merata</li>
+            <li>Memelihara ketentraman dan ketertiban wilayah</li>
+            <li>Meningkatkan kesejahteraan sosial masyarakat</li>
+            <li>Memberdayakan pemerintahan desa/kelurahan yang mandiri</li>
+            <li>Mewujudkan birokrasi kecamatan yang bersih dan akuntabel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: STRUKTUR ORGANISASI -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-struktur">
+  <div style="background:var(--navy);padding:60px 0 80px;">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--gold-light);">Kelembagaan</span>
+      <h2 class="section-title" style="color:var(--white);text-align:left;">Struktur Organisasi</h2>
+      <p style="color:rgba(255,255,255,0.7);font-size:15px;max-width:560px;line-height:1.7;margin-top:12px;">Susunan organisasi Kecamatan Kepahiang berdasarkan Peraturan Bupati Kepahiang tentang Kedudukan, Susunan Organisasi, Tugas dan Fungsi Kecamatan.</p>
+    </div>
+  </div>
+  <div class="section" style="margin-top:-40px;">
+    <div class="container">
+      <div style="background:var(--white);border-radius:var(--radius-lg);padding:52px 40px;box-shadow:var(--shadow-md);overflow-x:auto;">
+        <!-- BAGAN ORGANISASI -->
+        <div class="org-chart">
+
+          <!-- Level 1: CAMAT -->
+          <div class="org-level">
+            <div class="org-card" style="min-width:220px;max-width:240px;">
+              <div class="avatar">👤</div>
+              <h4>Camat Kepahiang</h4>
+              <div class="jabatan">Camat</div>
+            </div>
+          </div>
+
+          <div class="org-connector-v"></div>
+
+          <!-- Level 2: SEKRETARIAT + SEKSI-SEKSI -->
+          <div style="position:relative;display:flex;gap:20px;justify-content:center;flex-wrap:wrap;">
+            <div style="position:absolute;top:-20px;left:10%;right:10%;height:2px;background:rgba(15,42,92,0.2);"></div>
+
+            <!-- SEKRETARIAT -->
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0;">
+              <div class="org-card gold" style="min-width:160px;max-width:180px;">
+                <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+                <h4 style="font-size:12px;">Sekretariat</h4>
+                <div class="jabatan">Sekretaris Kecamatan</div>
+              </div>
+              <!-- Sub Bagian -->
+              <div class="org-connector-v" style="height:28px;"></div>
+              <div style="display:flex;gap:10px;">
+                <div class="org-card" style="min-width:130px;max-width:150px;border-top-color:var(--gold-light);">
+                  <div class="avatar" style="width:36px;height:36px;font-size:16px;">👤</div>
+                  <h4 style="font-size:11px;">Sub Bagian Umum</h4>
+                  <div class="jabatan" style="font-size:10px;">Kasubbag</div>
+                </div>
+                <div class="org-card" style="min-width:130px;max-width:150px;border-top-color:var(--gold-light);">
+                  <div class="avatar" style="width:36px;height:36px;font-size:16px;">👤</div>
+                  <h4 style="font-size:11px;">Sub Bagian Perencanaan & Laporan</h4>
+                  <div class="jabatan" style="font-size:10px;">Kasubbag</div>
+                </div>
+                <div class="org-card" style="min-width:130px;max-width:150px;border-top-color:var(--gold-light);">
+                  <div class="avatar" style="width:36px;height:36px;font-size:16px;">👤</div>
+                  <h4 style="font-size:11px;">Sub Bagian Keuangan</h4>
+                  <div class="jabatan" style="font-size:10px;">Kasubbag</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SEKSI-SEKSI -->
+            <div class="org-card green" style="min-width:145px;max-width:165px;">
+              <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+              <h4 style="font-size:12px;">Seksi Pemerintahan</h4>
+              <div class="jabatan">Kasi</div>
+            </div>
+            <div class="org-card green" style="min-width:145px;max-width:165px;">
+              <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+              <h4 style="font-size:12px;">Seksi Ketentraman & Ketertiban</h4>
+              <div class="jabatan">Kasi</div>
+            </div>
+            <div class="org-card green" style="min-width:145px;max-width:165px;">
+              <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+              <h4 style="font-size:12px;">Seksi Pembangunan Masyarakat Desa/Kel.</h4>
+              <div class="jabatan">Kasi</div>
+            </div>
+            <div class="org-card green" style="min-width:145px;max-width:165px;">
+              <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+              <h4 style="font-size:12px;">Seksi Kesejahteraan Sosial</h4>
+              <div class="jabatan">Kasi</div>
+            </div>
+            <div class="org-card green" style="min-width:145px;max-width:165px;">
+              <div class="avatar" style="width:44px;height:44px;font-size:20px;">👤</div>
+              <h4 style="font-size:12px;">Seksi Pelayanan Umum</h4>
+              <div class="jabatan">Kasi</div>
+            </div>
+          </div>
+
+          <div style="height:32px;"></div>
+
+          <!-- Kelompok Jabatan Fungsional -->
+          <div class="org-level">
+            <div class="org-card" style="min-width:220px;max-width:260px;border-top-color:#6B7280;">
+              <div class="avatar" style="background:#6B7280;width:44px;height:44px;font-size:20px;">👥</div>
+              <h4 style="font-size:12px;">Kelompok Jabatan Fungsional</h4>
+              <div class="jabatan">Pejabat Fungsional</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TABEL SEKSI-SEKSI -->
+        <div style="margin-top:52px;">
+          <h3 style="font-family:'Lora',serif;font-size:20px;color:var(--navy);margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid var(--gray-100);">Susunan Organisasi Kecamatan</h3>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--navy);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">a. Pimpinan</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Camat</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--gold);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">b. Sekretariat</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Sub Bag. Umum · Perencanaan & Laporan · Keuangan</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--green);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">c. Seksi Pemerintahan</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kasi Pemerintahan</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--green);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">d. Seksi Ketentraman & Ketertiban</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kasi Trantib</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--green);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">e. Seksi PMD/Kelurahan</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kasi Pembangunan Masyarakat Desa</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--green);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">f. Seksi Kesejahteraan Sosial</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kasi Kessos</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid var(--green);">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">g. Seksi Pelayanan Umum</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kasi Pelayanan Umum</p>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:18px;border-left:3px solid #6B7280;">
+              <div style="font-size:11px;font-weight:700;color:var(--gray-400);text-transform:uppercase;margin-bottom:8px;">h. Jabatan Fungsional</div>
+              <p style="font-size:13px;color:var(--navy);font-weight:600;">Kelompok Jabatan Fungsional</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: WILAYAH -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-wilayah">
+  <div style="background:var(--navy);padding:60px 0 80px;">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--gold-light);">Administrasi</span>
+      <h2 class="section-title" style="color:var(--white);text-align:left;">Wilayah Kecamatan Kepahiang</h2>
+      <p style="color:rgba(255,255,255,0.7);font-size:15px;max-width:560px;line-height:1.7;margin-top:12px;">Kecamatan Kepahiang membawahi 7 Kelurahan dan 16 Desa, total 23 wilayah administrasi.</p>
+    </div>
+  </div>
+  <div class="section" style="margin-top:-40px;">
+    <div class="container">
+      <div class="wilayah-grid">
+        <!-- KELURAHAN -->
+        <div class="wilayah-box kelurahan">
+          <h3>🏙️ Kelurahan <span style="font-size:13px;color:var(--gold);font-weight:600;margin-left:8px;">7 Kelurahan</span></h3>
+          <ul class="wilayah-list">
+            <li><span class="num">01</span> Dusun Kepahiang</li>
+            <li><span class="num">02</span> Kampung Pensiunan</li>
+            <li><span class="num">03</span> Padang Lekat</li>
+            <li><span class="num">04</span> Pasar Kepahiang</li>
+            <li><span class="num">05</span> Pasar Sejantung</li>
+            <li><span class="num">06</span> Pasar Ujung</li>
+            <li><span class="num">07</span> Pensiunan</li>
+          </ul>
+        </div>
+
+        <!-- DESA -->
+        <div class="wilayah-box">
+          <h3>🌿 Desa <span style="font-size:13px;color:var(--navy);font-weight:600;margin-left:8px;">16 Desa</span></h3>
+          <ul class="wilayah-list">
+            <li><span class="num">01</span> Bogor Baru</li>
+            <li><span class="num">02</span> Imigrasi Permu</li>
+            <li><span class="num">03</span> Kampung Bogor</li>
+            <li><span class="num">04</span> Karang Anyar</li>
+            <li><span class="num">05</span> Karang Endah</li>
+            <li><span class="num">06</span> Kelobak</li>
+            <li><span class="num">07</span> Kelilik</li>
+            <li><span class="num">08</span> Kuto Rejo</li>
+            <li><span class="num">09</span> Pagar Gunung</li>
+            <li><span class="num">10</span> Pelangkian</li>
+            <li><span class="num">11</span> Permu Bawah</li>
+            <li><span class="num">12</span> Permu</li>
+            <li><span class="num">13</span> Sukamerindu</li>
+            <li><span class="num">14</span> Taba Tebelet</li>
+            <li><span class="num">15</span> Tebat Monok</li>
+            <li><span class="num">16</span> Westkust</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Ringkasan -->
+      <div style="margin-top:40px;background:var(--navy);border-radius:var(--radius-lg);padding:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center;">
+        <div>
+          <div style="font-family:'Lora',serif;font-size:42px;font-weight:700;color:var(--gold-light);">7</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.65);font-weight:500;text-transform:uppercase;letter-spacing:0.5px;margin-top:4px;">Kelurahan</div>
+        </div>
+        <div>
+          <div style="font-family:'Lora',serif;font-size:42px;font-weight:700;color:var(--gold-light);">16</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.65);font-weight:500;text-transform:uppercase;letter-spacing:0.5px;margin-top:4px;">Desa</div>
+        </div>
+        <div>
+          <div style="font-family:'Lora',serif;font-size:42px;font-weight:700;color:var(--gold-light);">23</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.65);font-weight:500;text-transform:uppercase;letter-spacing:0.5px;margin-top:4px;">Total Wilayah</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: BERITA LENGKAP -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-berita">
+  <div style="background:var(--navy);padding:60px 0 80px;">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--gold-light);">Informasi Publik</span>
+      <h2 class="section-title" style="color:var(--white);text-align:left;">Berita & Informasi</h2>
+    </div>
+  </div>
+  <div class="section" style="margin-top:-40px;">
+    <div class="container">
+      <!-- Filter -->
+      <div style="display:flex;gap:10px;margin-bottom:28px;flex-wrap:wrap;">
+        <button onclick="filterBerita('semua')" class="filter-btn active" id="filter-semua">Semua</button>
+        <button onclick="filterBerita('pengumuman')" class="filter-btn" id="filter-pengumuman">Pengumuman</button>
+        <button onclick="filterBerita('kegiatan')" class="filter-btn" id="filter-kegiatan">Kegiatan</button>
+        <button onclick="filterBerita('pembangunan')" class="filter-btn" id="filter-pembangunan">Pembangunan</button>
+        <button onclick="filterBerita('sosial')" class="filter-btn" id="filter-sosial">Sosial</button>
+      </div>
+      <div id="all-news-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+        <!-- diisi JS -->
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: KONTAK -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-kontak">
+  <div style="background:var(--navy);padding:60px 0 80px;">
+    <div class="container">
+      <span class="section-eyebrow" style="color:var(--gold-light);">Hubungi Kami</span>
+      <h2 class="section-title" style="color:var(--white);text-align:left;">Kontak & Layanan</h2>
+    </div>
+  </div>
+  <div class="section" style="margin-top:-40px;">
+    <div class="container">
+      <div class="kontak-grid">
+        <div class="kontak-info">
+          <h3>Informasi Kontak</h3>
+          <div class="kontak-item"><div class="ico">📍</div><div><h4>Alamat</h4><p>Jl. Merapi No. 1, Kepahiang<br>Kabupaten Kepahiang, Bengkulu 39362</p></div></div>
+          <div class="kontak-item"><div class="ico">📞</div><div><h4>Telepon</h4><p>(0736) 21XXX</p></div></div>
+          <div class="kontak-item"><div class="ico">📧</div><div><h4>Email</h4><p>kecamatan.kepahiang@kepahiangkab.go.id</p></div></div>
+          <div class="kontak-item"><div class="ico">🕐</div><div><h4>Jam Kerja</h4><p>Senin – Jumat: 08.00 – 16.00 WIB<br>Sabtu – Minggu: Tutup</p></div></div>
+          <div class="kontak-item"><div class="ico">🌐</div><div><h4>Website Kabupaten</h4><p>www.kepahiangkab.go.id</p></div></div>
+          <div style="background:var(--gold-pale);border-radius:var(--radius);padding:20px;border-left:4px solid var(--gold);margin-top:12px;">
+            <p style="font-size:13px;color:var(--gray-600);"><strong>Layanan PATEN</strong><br>Pelayanan Administrasi Terpadu Kecamatan tersedia setiap hari Kamis tanpa biaya.</p>
+          </div>
+        </div>
+        <div class="kontak-form-box">
+          <h3>Kirim Pesan / Pengaduan</h3>
+          <div id="kontak-alert" class="alert"></div>
+          <div class="form-group"><label>Nama Lengkap *</label><input type="text" id="k-nama" placeholder="Nama Anda"></div>
+          <div class="form-group"><label>Email *</label><input type="email" id="k-email" placeholder="email@contoh.com"></div>
+          <div class="form-group"><label>Nomor Telepon</label><input type="text" id="k-telp" placeholder="08xx-xxxx-xxxx"></div>
+          <div class="form-group"><label>Perihal *</label>
+            <select id="k-perihal">
+              <option value="">-- Pilih Perihal --</option>
+              <option>Pengaduan Pelayanan</option>
+              <option>Permohonan Informasi</option>
+              <option>Usulan Pembangunan</option>
+              <option>Laporan Ketertiban Umum</option>
+              <option>Saran & Masukan</option>
+              <option>Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Pesan / Uraian *</label><textarea id="k-pesan" placeholder="Uraikan pesan atau laporan Anda..."></textarea></div>
+          <button class="btn-submit" onclick="kirimKontak()" style="width:100%;">📤 Kirim Pesan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ -->
+<!-- PAGE: DASHBOARD OPERATOR -->
+<!-- ══════════════════════════════════════════ -->
+<div class="page" id="page-dashboard">
+  <div class="dashboard-wrap">
+    <div class="sidebar">
+      <div class="sidebar-user">
+        <div class="ava">👤</div>
+        <h4 id="sidebar-nama">Operator</h4>
+        <p id="sidebar-role">Operator Berita</p>
+      </div>
+      <div class="sidebar-menu">
+        <a onclick="switchDash('dash-overview')" class="active" id="smenu-overview"><span class="ico">📊</span> Dashboard</a>
+        <a onclick="switchDash('dash-berita')" id="smenu-berita"><span class="ico">📰</span> Kelola Berita</a>
+        <a onclick="switchDash('dash-poster')" id="smenu-poster"><span class="ico">🖼️</span> Kelola Poster</a>
+        <a onclick="switchDash('dash-pengumuman')" id="smenu-pengumuman"><span class="ico">📋</span> Pengumuman</a>
+        <a onclick="switchDash('dash-profil')" id="smenu-profil"><span class="ico">👤</span> Profil Saya</a>
+      </div>
+      <div class="sidebar-logout">
+        <button onclick="doLogout()">🚪 Keluar</button>
+      </div>
+    </div>
+
+    <div class="dashboard-content">
+      <!-- OVERVIEW -->
+      <div id="dash-overview">
+        <div class="dash-header">
+          <h2>Selamat Datang, <span id="dash-nama">Operator</span>!</h2>
+          <p>Panel Manajemen Konten — Kecamatan Kepahiang</p>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat"><div class="icon">📰</div><div><div class="dash-stat-num" id="stat-total">0</div><div class="dash-stat-label">Total Berita</div></div></div>
+          <div class="dash-stat"><div class="icon">✅</div><div><div class="dash-stat-num" id="stat-publish">0</div><div class="dash-stat-label">Terpublikasi</div></div></div>
+          <div class="dash-stat"><div class="icon">📝</div><div><div class="dash-stat-num" id="stat-draft">0</div><div class="dash-stat-label">Draft</div></div></div>
+        </div>
+        <div class="card-box">
+          <div class="card-box-header"><h3>📰 Berita Terbaru</h3><button class="btn-add" onclick="switchDash('dash-berita')">+ Tambah Berita</button></div>
+          <table class="table-berita">
+            <thead><tr><th>Judul</th><th>Kategori</th><th>Tanggal</th><th>Status</th></tr></thead>
+            <tbody id="overview-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- KELOLA BERITA -->
+      <div id="dash-berita" style="display:none;">
+        <div class="dash-header">
+          <h2>Kelola Berita</h2>
+          <p>Tambah, edit, dan kelola berita di portal publik</p>
+        </div>
+        <div class="card-box">
+          <div class="card-box-header">
+            <h3>📝 Tambah Berita Baru</h3>
+            <button class="btn-add" onclick="toggleFormBerita()" id="toggle-form-btn">+ Buka Form</button>
+          </div>
+          <div class="form-berita" id="form-berita-wrap">
+            <div id="form-alert" class="alert"></div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Judul Berita *</label>
+                <input type="text" id="b-judul" placeholder="Masukkan judul berita...">
+              </div>
+              <div class="form-group">
+                <label>Kategori *</label>
+                <select id="b-kategori">
+                  <option value="">-- Pilih Kategori --</option>
+                  <option value="pengumuman">Pengumuman</option>
+                  <option value="kegiatan">Kegiatan</option>
+                  <option value="pembangunan">Pembangunan</option>
+                  <option value="sosial">Sosial</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Tanggal Berita *</label>
+                <input type="text" id="b-tanggal" placeholder="cth: 31 Maret 2026">
+              </div>
+              <div class="form-group">
+                <label>Status Publikasi</label>
+                <select id="b-status">
+                  <option value="publish">Publish (Tampil di Website)</option>
+                  <option value="draft">Draft (Simpan Sementara)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Ikon / Emoji Berita</label>
+              <input type="text" id="b-ikon" placeholder="Emoji: 🏛️ atau 🌿 atau 📋">
+            </div>
+            <div class="form-group">
+              <label>Ringkasan / Preview *</label>
+              <textarea id="b-ringkasan" rows="3" placeholder="Ringkasan singkat berita..."></textarea>
+            </div>
+            <div class="form-group">
+              <label>Isi Berita Lengkap *</label>
+              <textarea id="b-isi" rows="6" placeholder="Tulis isi berita lengkap di sini..."></textarea>
+            </div>
+            <div style="background:var(--gray-50);border-radius:var(--radius);padding:20px;margin-bottom:16px;border:1.5px dashed var(--gray-200);">
+              <div style="font-size:13px;font-weight:700;color:var(--navy);margin-bottom:14px;">📎 Lampiran Media (Opsional)</div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>🖼️ URL Gambar</label>
+                  <input type="url" id="b-gambar" placeholder="https://...">
+                </div>
+                <div class="form-group">
+                  <label>🎬 Link Video YouTube</label>
+                  <input type="url" id="b-youtube" placeholder="https://www.youtube.com/watch?v=...">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>📹 URL Video Langsung (.mp4)</label>
+                <input type="url" id="b-video" placeholder="https://...">
+              </div>
+            </div>
+            <div>
+              <button class="btn-cancel" onclick="toggleFormBerita()">✕ Batal</button>
+              <button class="btn-submit" onclick="simpanBerita()">💾 Simpan &amp; Publikasikan</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-box">
+          <div class="card-box-header"><h3>📋 Daftar Semua Berita</h3></div>
+          <table class="table-berita">
+            <thead><tr><th>Judul</th><th>Kategori</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr></thead>
+            <tbody id="berita-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- KELOLA POSTER -->
+      <div id="dash-poster" style="display:none;">
+        <div class="dash-header"><h2>Kelola Poster</h2><p>Tambah dan hapus poster/banner di halaman beranda</p></div>
+        <div class="card-box">
+          <div class="card-box-header">
+            <h3>🖼️ Tambah Poster Baru</h3>
+            <button class="btn-add" onclick="toggleFormPoster()" id="toggle-poster-btn">+ Buka Form</button>
+          </div>
+          <div class="form-berita" id="form-poster-wrap">
+            <div id="poster-alert" class="alert"></div>
+            <div class="form-group"><label>Judul Poster *</label><input type="text" id="p-judul" placeholder="Judul poster..."></div>
+            <div class="form-group"><label>URL Gambar *</label><input type="url" id="p-gambar" placeholder="https://..." oninput="previewPoster()"></div>
+            <div id="poster-preview-box" style="margin-bottom:14px;"></div>
+            <div class="form-group"><label>Deskripsi (opsional)</label><textarea id="p-deskripsi" rows="2" placeholder="Keterangan poster..."></textarea></div>
+            <div class="form-group"><label>Link Tujuan (opsional)</label><input type="url" id="p-link" placeholder="https://..."></div>
+            <div>
+              <button class="btn-cancel" onclick="toggleFormPoster()">✕ Batal</button>
+              <button class="btn-submit" onclick="simpanPoster()">💾 Simpan Poster</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-box">
+          <div class="card-box-header"><h3>🖼️ Daftar Poster</h3></div>
+          <div id="poster-list-dash" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;"></div>
+        </div>
+      </div>
+
+      <!-- PENGUMUMAN -->
+      <div id="dash-pengumuman" style="display:none;">
+        <div class="dash-header"><h2>Pengumuman</h2><p>Kelola pengumuman Kecamatan Kepahiang</p></div>
+        <div class="card-box">
+          <p style="color:var(--gray-400);font-size:14px;">Fitur manajemen pengumuman akan tersedia segera.</p>
+        </div>
+      </div>
+
+      <!-- PROFIL SAYA -->
+      <div id="dash-profil" style="display:none;">
+        <div class="dash-header"><h2>Profil Saya</h2><p>Informasi akun operator</p></div>
+        <div class="card-box" style="max-width:500px;">
+          <div style="text-align:center;padding:20px 0 28px;">
+            <div style="font-size:56px;margin-bottom:12px;">👤</div>
+            <h3 id="profil-nama" style="font-family:'Lora',serif;font-size:20px;color:var(--navy);"></h3>
+            <p id="profil-role" style="font-size:13px;color:var(--gold);font-weight:600;margin-top:4px;"></p>
+          </div>
+          <div class="form-group"><label>Nama Lengkap</label><input type="text" id="profil-input-nama"></div>
+          <div class="form-group"><label>Email</label><input type="email" id="profil-input-email"></div>
+          <button class="btn-submit">💾 Simpan Perubahan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Kecamatan Kepahiang</h3>
+        <p>Pelayanan prima untuk masyarakat Kecamatan Kepahiang yang maju, sejahtera, dan berdaya saing.</p>
+        <div style="margin-top:20px;display:flex;gap:12px;">
+          <span style="background:rgba(255,255,255,0.08);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;">📘</span>
+          <span style="background:rgba(255,255,255,0.08);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;">📸</span>
+          <span style="background:rgba(255,255,255,0.08);border-radius:50%;width:36px;height:36px;display:flex;align-items:center;justify-content:center;font-size:16px;cursor:pointer;">▶️</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <a onclick="showPage('beranda')">Beranda</a>
+        <a onclick="showPage('profil')">Profil Kecamatan</a>
+        <a onclick="showPage('struktur')">Struktur Organisasi</a>
+        <a onclick="showPage('wilayah')">Desa & Kelurahan</a>
+        <a onclick="showPage('berita')">Berita</a>
+      </div>
+      <div class="footer-col">
+        <h4>Layanan</h4>
+        <a>PATEN</a>
+        <a>Surat Keterangan</a>
+        <a>Pengaduan Masyarakat</a>
+        <a>Musrenbangcam</a>
+        <a>Monografi Kecamatan</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <a>📍 Jl. Merapi No. 1, Kepahiang</a>
+        <a>📞 (0736) 21XXX</a>
+        <a>📧 kecamatan.kepahiang@</a>
+        <a>🕐 Senin–Jumat 08.00–16.00</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Kecamatan Kepahiang — Kabupaten Kepahiang, Provinsi Bengkulu. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<!-- LOGIN OVERLAY -->
+<div class="login-overlay" id="login-overlay">
+  <div class="login-box" style="position:relative;">
+    <button class="login-close" onclick="closeLogin()">✕</button>
+    <h2>Login Pegawai</h2>
+    <p>Masuk ke Panel Manajemen Kecamatan Kepahiang</p>
+    <div id="login-alert" class="alert"></div>
+    <div class="form-group"><label>Username</label><input type="text" id="login-user" placeholder="Username..."></div>
+    <div class="form-group"><label>Kata Sandi</label><input type="password" id="login-pass" placeholder="••••••••" onkeydown="if(event.key==='Enter')doLogin()"></div>
+    <button class="btn-submit" onclick="doLogin()" style="width:100%;">🔑 Masuk</button>
+  </div>
+</div>
+
+<script>
+// ════════════════════════════════
+// DATA & USERS
+// ════════════════════════════════
+var currentUser = null;
+
+// SHA-256 sederhana
+async function sha256(msg){
+  var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(msg));
+  return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+
+// user: admin / kecamatan123
+var USERS=[
+  {username:'admin',passhash:'a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3',nama:'Administrator Kecamatan',role:'Admin'},
+  {username:'operator',passhash:'a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3',nama:'Operator Kecamatan',role:'Operator Berita'}
+];
+
+var BERITA_SAMPLE=[
+  {id:1,judul:'Musrenbangcam Kecamatan Kepahiang Tahun 2026 Digelar Meriah',kategori:'kegiatan',tanggal:'28 Maret 2026',ringkasan:'Musyawarah Perencanaan Pembangunan Kecamatan Kepahiang Tahun 2026 berhasil digelar dengan penuh semangat dan partisipasi aktif dari seluruh kepala desa dan lurah.',isi:'Musrenbangcam dihadiri oleh seluruh kepala desa dan lurah se-Kecamatan Kepahiang. Berbagai usulan pembangunan prioritas disampaikan oleh masyarakat.',ikon:'🏛️',status:'publish',gambar:'',youtube:'',video:''},
+  {id:2,judul:'Pelayanan PATEN Kecamatan Kepahiang Semakin Mudah dan Cepat',kategori:'pengumuman',tanggal:'20 Maret 2026',ringkasan:'Kecamatan Kepahiang terus meningkatkan kualitas layanan administrasi terpadu (PATEN) bagi masyarakat tanpa dipungut biaya.',isi:'Layanan PATEN kini tersedia setiap hari Kamis pukul 08.00 – 14.00 WIB. Masyarakat dapat mengurus berbagai keperluan administrasi di satu tempat.',ikon:'📄',status:'publish',gambar:'',youtube:'',video:''},
+  {id:3,judul:'Program Gotong Royong Bersih Desa Se-Kecamatan Kepahiang',kategori:'kegiatan',tanggal:'15 Maret 2026',ringkasan:'Kecamatan Kepahiang menggagas program gotong royong bulanan yang melibatkan seluruh elemen masyarakat desa dan kelurahan.',isi:'Program ini bertujuan memupuk rasa kebersamaan dan menjaga kebersihan lingkungan di seluruh wilayah kecamatan.',ikon:'🌿',status:'publish',gambar:'',youtube:'',video:''}
+];
+
+// LocalStorage helpers
+function loadBerita(){
+  var s=localStorage.getItem('kec_kepahiang_berita');
+  if(!s){ saveBerita(BERITA_SAMPLE); return BERITA_SAMPLE; }
+  return JSON.parse(s);
+}
+function saveBerita(d){ localStorage.setItem('kec_kepahiang_berita',JSON.stringify(d)); }
+function loadPoster(){
+  var s=localStorage.getItem('kec_kepahiang_poster'); return s?JSON.parse(s):[];
+}
+function savePoster(d){ localStorage.setItem('kec_kepahiang_poster',JSON.stringify(d)); }
+
+function escHtml(s){
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function catLabel(k){
+  var m={pengumuman:'Pengumuman',kegiatan:'Kegiatan',pembangunan:'Pembangunan',sosial:'Sosial'};
+  return m[k]||k;
+}
+
+// ════════════════════════════════
+// NAVIGASI
+// ════════════════════════════════
+function showPage(id){
+  if(id==='dashboard'&&!currentUser){ openLogin(); return; }
+  document.querySelectorAll('.page').forEach(function(p){ p.classList.remove('active'); });
+  document.querySelectorAll('nav a').forEach(function(a){ a.classList.remove('active'); });
+  var pg=document.getElementById('page-'+id);
+  if(pg) pg.classList.add('active');
+  var nav=document.getElementById('nav-'+id);
+  if(nav) nav.classList.add('active');
+  window.scrollTo(0,0);
+  if(id==='beranda'){ renderHomeNews(); renderHomePoster(); }
+  if(id==='dashboard'){ renderDashboard(); }
+  if(id==='berita'){ renderAllNews('semua'); }
+  var nm=document.getElementById('main-nav');
+  if(nm) nm.classList.remove('open');
+}
+
+function toggleMobileNav(){
+  var nm=document.getElementById('main-nav');
+  if(nm) nm.classList.toggle('open');
+}
+
+// ════════════════════════════════
+// RENDER BERITA
+// ════════════════════════════════
+function renderHomeNews(){
+  var data=loadBerita().filter(function(b){ return b.status==='publish'; });
+  var grid=document.getElementById('home-news-grid');
+  if(!grid) return;
+  if(!data.length){ grid.innerHTML='<p style="color:var(--gray-400);text-align:center;padding:40px;">Belum ada berita.</p>'; return; }
+  var featured=data[0];
+  var sidebar=data.slice(1,4);
+  var fImg=featured.gambar?'<img src="'+escHtml(featured.gambar)+'" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display=\'none\'">':'';
+  var html='<div class="news-featured" onclick="void(0)">'+
+    '<div class="news-featured-img">'+fImg+(fImg?'':'<span>'+escHtml(featured.ikon||'📰')+'</span>')+
+    '<span class="category-tag">'+catLabel(featured.kategori)+'</span></div>'+
+    '<div class="news-featured-body">'+
+      '<h3>'+escHtml(featured.judul)+'</h3>'+
+      '<p>'+escHtml(featured.ringkasan)+'</p>'+
+      '<div class="news-meta"><span>📅 '+escHtml(featured.tanggal)+'</span></div>'+
+    '</div></div>'+
+    '<div class="news-sidebar">';
+  sidebar.forEach(function(b){
+    html+='<div class="news-card-sm">'+
+      '<span class="tag">'+catLabel(b.kategori)+'</span>'+
+      '<h4>'+escHtml(b.judul)+'</h4>'+
+      '<div class="date">📅 '+escHtml(b.tanggal)+'</div>'+
+    '</div>';
+  });
+  html+='</div>';
+  grid.innerHTML=html;
+}
+
+function renderAllNews(filter){
+  var data=loadBerita().filter(function(b){ return b.status==='publish'; });
+  if(filter!=='semua') data=data.filter(function(b){ return b.kategori===filter; });
+  var grid=document.getElementById('all-news-grid');
+  if(!grid) return;
+  if(!data.length){ grid.innerHTML='<p style="color:var(--gray-400);text-align:center;padding:40px;grid-column:1/-1;">Tidak ada berita dalam kategori ini.</p>'; return; }
+  grid.innerHTML=data.map(function(b){
+    var imgHtml=b.gambar?'<img src="'+escHtml(b.gambar)+'" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display=\'none\'">':'<span style="font-size:40px;">'+escHtml(b.ikon||'📰')+'</span>';
+    return '<div class="news-featured">'+
+      '<div class="news-featured-img">'+imgHtml+'<span class="category-tag">'+catLabel(b.kategori)+'</span></div>'+
+      '<div class="news-featured-body">'+
+        '<h3>'+escHtml(b.judul)+'</h3>'+
+        '<p>'+escHtml(b.ringkasan)+'</p>'+
+        '<div class="news-meta"><span>📅 '+escHtml(b.tanggal)+'</span></div>'+
+      '</div></div>';
+  }).join('');
+}
+
+function filterBerita(cat){
+  document.querySelectorAll('.filter-btn').forEach(function(b){ b.classList.remove('active'); });
+  var btn=document.getElementById('filter-'+cat); if(btn) btn.classList.add('active');
+  renderAllNews(cat);
+}
+
+// ════════════════════════════════
+// POSTER
+// ════════════════════════════════
+function renderHomePoster(){
+  var data=loadPoster();
+  var sec=document.getElementById('poster-section');
+  var grid=document.getElementById('poster-display-grid');
+  if(!sec||!grid) return;
+  if(!data.length){ sec.style.display='none'; return; }
+  sec.style.display='block';
+  grid.innerHTML=data.map(function(p){
+    return '<div style="background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);cursor:pointer;" onclick="'+(p.link?'window.open(\''+escHtml(p.link)+'\',\'_blank\')':'void(0)')+'">'+
+      '<img src="'+escHtml(p.gambar)+'" alt="'+escHtml(p.judul)+'" style="width:100%;height:180px;object-fit:cover;" onerror="this.style.background=\'var(--gray-100)\';this.removeAttribute(\'src\')">'+
+      '<div style="padding:12px;"><div style="font-size:13px;font-weight:700;color:var(--navy);">'+escHtml(p.judul)+'</div>'+
+      (p.deskripsi?'<div style="font-size:12px;color:var(--gray-400);margin-top:4px;">'+escHtml(p.deskripsi)+'</div>':'')+'</div></div>';
+  }).join('');
+}
+
+function toggleFormPoster(){
+  var f=document.getElementById('form-poster-wrap');
+  var b=document.getElementById('toggle-poster-btn');
+  var open=f.classList.toggle('open');
+  if(b) b.textContent=open?'− Tutup Form':'+ Buka Form';
+}
+
+function previewPoster(){
+  var url=(document.getElementById('p-gambar')||{}).value||'';
+  var box=document.getElementById('poster-preview-box');
+  if(!box) return;
+  box.innerHTML=url?'<img src="'+escHtml(url)+'" style="width:100%;max-height:160px;object-fit:cover;border-radius:8px;" onerror="this.style.display=\'none\'">':'';
+}
+
+function simpanPoster(){
+  var al=document.getElementById('poster-alert');
+  al.className='alert'; al.style.display='none';
+  var judul=(document.getElementById('p-judul')||{}).value||'';
+  var gambar=(document.getElementById('p-gambar')||{}).value||'';
+  var deskripsi=(document.getElementById('p-deskripsi')||{}).value||'';
+  var link=(document.getElementById('p-link')||{}).value||'';
+  judul=judul.trim(); gambar=gambar.trim();
+  if(!judul||!gambar){
+    al.className='alert alert-error show'; al.textContent='Judul dan URL Gambar wajib diisi.'; return;
+  }
+  var data=loadPoster();
+  var newId=data.length?Math.max.apply(null,data.map(function(p){ return p.id; }))+1:1;
+  data.unshift({id:newId,judul:judul,gambar:gambar,deskripsi:deskripsi.trim(),link:link.trim()});
+  savePoster(data);
+  al.className='alert alert-success show'; al.textContent='✅ Poster berhasil disimpan!';
+  ['p-judul','p-gambar','p-deskripsi','p-link'].forEach(function(id){ var el=document.getElementById(id); if(el) el.value=''; });
+  var box=document.getElementById('poster-preview-box'); if(box) box.innerHTML='';
+  renderPosterDash(); renderHomePoster();
+}
+
+function hapusPoster(id){
+  if(!confirm('Yakin ingin menghapus poster ini?')) return;
+  savePoster(loadPoster().filter(function(p){ return p.id!==id; }));
+  renderPosterDash(); renderHomePoster();
+}
+
+function renderPosterDash(){
+  var data=loadPoster();
+  var grid=document.getElementById('poster-list-dash');
+  if(!grid) return;
+  if(!data.length){
+    grid.innerHTML='<p style="color:var(--gray-400);font-size:14px;padding:24px;text-align:center;">Belum ada poster. Klik + Buka Form untuk menambahkan.</p>';
+    return;
+  }
+  grid.innerHTML=data.map(function(p){
+    return '<div style="background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--gray-100);">'+
+      '<img src="'+escHtml(p.gambar)+'" alt="'+escHtml(p.judul)+'" style="width:100%;height:120px;object-fit:cover;" onerror="this.style.background=\'var(--gray-100)\';this.removeAttribute(\'src\')">'+
+      '<div style="padding:10px;">'+
+        '<div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+escHtml(p.judul)+'</div>'+
+        '<button class="btn-action del" onclick="hapusPoster('+p.id+')" style="font-size:11px;width:100%;">🗑️ Hapus</button>'+
+      '</div></div>';
+  }).join('');
+}
+
+// ════════════════════════════════
+// LOGIN
+// ════════════════════════════════
+function openLogin(){ document.getElementById('login-overlay').classList.add('open'); }
+function closeLogin(){ document.getElementById('login-overlay').classList.remove('open'); }
+
+async function doLogin(){
+  var u=document.getElementById('login-user').value.trim();
+  var p=document.getElementById('login-pass').value;
+  var al=document.getElementById('login-alert');
+  al.className='alert'; al.style.display='none';
+  if(!u||!p){
+    al.className='alert alert-error show'; al.textContent='Username dan kata sandi tidak boleh kosong.'; return;
+  }
+  var inputHash=await sha256(p);
+  var user=USERS.find(function(x){ return x.username===u && x.passhash===inputHash; });
+  if(!user){
+    al.className='alert alert-error show'; al.textContent='Username atau kata sandi salah. Silakan coba lagi.'; return;
+  }
+  currentUser=user;
+  closeLogin();
+  document.getElementById('login-user').value='';
+  document.getElementById('login-pass').value='';
+  document.getElementById('sidebar-nama').textContent=user.nama;
+  document.getElementById('sidebar-role').textContent=user.role;
+  document.getElementById('dash-nama').textContent=user.nama.split(',')[0];
+  document.getElementById('profil-nama').textContent=user.nama;
+  document.getElementById('profil-role').textContent=user.role;
+  document.getElementById('profil-input-nama').value=user.nama;
+  document.getElementById('profil-input-email').value=user.username+'@kecamatan.kepahiangkab.go.id';
+  showPage('dashboard');
+}
+
+function doLogout(){ currentUser=null; showPage('beranda'); }
+
+// ════════════════════════════════
+// DASHBOARD
+// ════════════════════════════════
+function renderDashboard(){
+  var data=loadBerita();
+  var pub=data.filter(function(b){ return b.status==='publish'; });
+  var dft=data.filter(function(b){ return b.status==='draft'; });
+  document.getElementById('stat-total').textContent=data.length;
+  document.getElementById('stat-publish').textContent=pub.length;
+  document.getElementById('stat-draft').textContent=dft.length;
+  renderOverviewTable(data.slice(0,5));
+  renderBeritaTable(data);
+}
+
+function renderOverviewTable(data){
+  var tb=document.getElementById('overview-tbody');
+  if(!tb) return;
+  tb.innerHTML=data.map(function(b){
+    return '<tr>'+
+      '<td>'+escHtml(b.judul)+'</td>'+
+      '<td><span style="font-size:12px;background:var(--gray-100);padding:2px 8px;border-radius:10px;">'+catLabel(b.kategori)+'</span></td>'+
+      '<td>'+escHtml(b.tanggal)+'</td>'+
+      '<td><span class="status-badge status-'+b.status+'">'+(b.status==='publish'?'✅ Publish':'📝 Draft')+'</span></td>'+
+    '</tr>';
+  }).join('');
+}
+
+function renderBeritaTable(data){
+  var tb=document.getElementById('berita-tbody');
+  if(!tb) return;
+  tb.innerHTML=data.map(function(b){
+    return '<tr>'+
+      '<td>'+escHtml(b.judul)+'</td>'+
+      '<td><span style="font-size:12px;background:var(--gray-100);padding:2px 8px;border-radius:10px;">'+catLabel(b.kategori)+'</span></td>'+
+      '<td>'+escHtml(b.tanggal)+'</td>'+
+      '<td><span class="status-badge status-'+b.status+'">'+(b.status==='publish'?'✅ Publish':'📝 Draft')+'</span></td>'+
+      '<td>'+
+        '<button class="btn-action" onclick="toggleStatus('+b.id+')">'+(b.status==='publish'?'Jadikan Draft':'Publish')+'</button>'+
+        '<button class="btn-action del" onclick="hapusBerita('+b.id+')">Hapus</button>'+
+      '</td>'+
+    '</tr>';
+  }).join('')||'<tr><td colspan="5" style="text-align:center;color:var(--gray-400);padding:28px;">Belum ada berita.</td></tr>';
+}
+
+function switchDash(id){
+  ['dash-overview','dash-berita','dash-poster','dash-pengumuman','dash-profil'].forEach(function(d){
+    var el=document.getElementById(d); if(el) el.style.display=d===id?'block':'none';
+  });
+  ['smenu-overview','smenu-berita','smenu-poster','smenu-pengumuman','smenu-profil'].forEach(function(d){
+    var el=document.getElementById(d); if(el) el.classList.remove('active');
+  });
+  var map={'dash-overview':'smenu-overview','dash-berita':'smenu-berita','dash-poster':'smenu-poster','dash-pengumuman':'smenu-pengumuman','dash-profil':'smenu-profil'};
+  if(map[id]){ var el=document.getElementById(map[id]); if(el) el.classList.add('active'); }
+  if(id==='dash-poster') renderPosterDash();
+  else renderDashboard();
+}
+
+// ════════════════════════════════
+// FORM BERITA
+// ════════════════════════════════
+function toggleFormBerita(){
+  var form=document.getElementById('form-berita-wrap');
+  var btn=document.getElementById('toggle-form-btn');
+  var open=form.classList.toggle('open');
+  if(btn) btn.textContent=open?'− Tutup Form':'+ Buka Form';
+}
+
+function simpanBerita(){
+  var al=document.getElementById('form-alert');
+  al.className='alert'; al.style.display='none';
+  var judul=(document.getElementById('b-judul')||{}).value||'';
+  var kategori=(document.getElementById('b-kategori')||{}).value||'';
+  var tanggal=(document.getElementById('b-tanggal')||{}).value||'';
+  var ringkasan=(document.getElementById('b-ringkasan')||{}).value||'';
+  var isi=(document.getElementById('b-isi')||{}).value||'';
+  var ikon=(document.getElementById('b-ikon')||{}).value||'📰';
+  var status=(document.getElementById('b-status')||{}).value||'publish';
+  var gambar=(document.getElementById('b-gambar')||{}).value||'';
+  var youtube=(document.getElementById('b-youtube')||{}).value||'';
+  var video=(document.getElementById('b-video')||{}).value||'';
+  judul=judul.trim(); kategori=kategori.trim(); tanggal=tanggal.trim(); ringkasan=ringkasan.trim(); isi=isi.trim();
+  if(!judul||!kategori||!tanggal||!ringkasan||!isi){
+    al.className='alert alert-error show'; al.textContent='Harap lengkapi semua field yang wajib diisi (*).'; return;
+  }
+  var data=loadBerita();
+  var newId=data.length?Math.max.apply(null,data.map(function(b){ return b.id; }))+1:1;
+  data.unshift({id:newId,judul:judul,kategori:kategori,tanggal:tanggal,ringkasan:ringkasan,isi:isi,ikon:ikon||'📰',status:status,gambar:gambar.trim(),youtube:youtube.trim(),video:video.trim()});
+  saveBerita(data);
+  al.className='alert alert-success show'; al.textContent='✅ Berita berhasil disimpan!';
+  ['b-judul','b-kategori','b-tanggal','b-ringkasan','b-isi','b-ikon','b-gambar','b-youtube','b-video'].forEach(function(id){
+    var el=document.getElementById(id); if(el) el.value='';
+  });
+  var bs=document.getElementById('b-status'); if(bs) bs.value='publish';
+  renderDashboard();
+}
+
+function hapusBerita(id){
+  if(!confirm('Yakin ingin menghapus berita ini?')) return;
+  saveBerita(loadBerita().filter(function(b){ return b.id!==id; }));
+  renderDashboard();
+}
+
+function toggleStatus(id){
+  saveBerita(loadBerita().map(function(b){ return b.id===id?Object.assign({},b,{status:b.status==='publish'?'draft':'publish'}):b; }));
+  renderDashboard();
+}
+
+// ════════════════════════════════
+// KONTAK
+// ════════════════════════════════
+function kirimKontak(){
+  var al=document.getElementById('kontak-alert');
+  var nama=document.getElementById('k-nama').value.trim();
+  var email=document.getElementById('k-email').value.trim();
+  var perihal=document.getElementById('k-perihal').value;
+  var pesan=document.getElementById('k-pesan').value.trim();
+  if(!nama||!email||!perihal||!pesan){
+    al.className='alert alert-error show'; al.textContent='Harap lengkapi semua field yang wajib diisi.'; return;
+  }
+  al.className='alert alert-success show'; al.textContent='✅ Pesan Anda telah terkirim. Terima kasih telah menghubungi Kecamatan Kepahiang.';
+  ['k-nama','k-email','k-telp','k-pesan'].forEach(function(i){ document.getElementById(i).value=''; });
+  document.getElementById('k-perihal').value='';
+}
+
+// ════════════════════════════════
+// INIT
+// ════════════════════════════════
+window.addEventListener('DOMContentLoaded', function(){
+  renderHomeNews();
+  renderHomePoster();
+});
+</script>
+</body>
+</html>
